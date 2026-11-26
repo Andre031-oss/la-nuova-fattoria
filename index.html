@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="La Nuova Fattoria — negozio di animali: cani, gatti, uccelli, pesci, piccoli mammiferi, rettili e animali da cortile. Vieni a conoscerli dal vivo.">
+    <meta name="theme-color" content="#0e2a22">
+    <title>La Nuova Fattoria — Negozio di animali</title>
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232e7d4f'%3E%3Cellipse cx='12' cy='16' rx='5.5' ry='4'/%3E%3Ccircle cx='5.5' cy='10' r='2.2'/%3E%3Ccircle cx='10' cy='6.5' r='2.2'/%3E%3Ccircle cx='14' cy='6.5' r='2.2'/%3E%3Ccircle cx='18.5' cy='10' r='2.2'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+
+    <header class="site-header" id="siteHeader">
+        <div class="container header-inner">
+            <a href="#top" class="brand" aria-label="La Nuova Fattoria, home">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <ellipse cx="12" cy="16" rx="5.5" ry="4" />
+                    <circle cx="5.5" cy="10" r="2.2" />
+                    <circle cx="10" cy="6.5" r="2.2" />
+                    <circle cx="14" cy="6.5" r="2.2" />
+                    <circle cx="18.5" cy="10" r="2.2" />
+                </svg>
+                La Nuova Fattoria
+            </a>
+            <nav class="nav" id="nav" aria-label="Navigazione principale">
+                <a href="#animali">Animali</a>
+                <a href="#necessario">Accessori</a>
+                <a href="#chi-siamo">Chi siamo</a>
+                <a href="#galleria">Galleria</a>
+                <a href="#contatti">Contatti</a>
+            </nav>
+            <a href="#contatti" class="btn btn-sun btn-sm header-cta">Vieni a trovarci</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Apri menu" aria-expanded="false"
+                aria-controls="nav"><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <p class="hero-kicker">Negozio di animali</p>
+                    <h1 data-split>Cerchi un nuovo<br>amico a quattro zampe,<br>a due ali o a pinne?</h1>
+                    <p class="hero-sub">Da La Nuova Fattoria trovi cani, gatti, uccelli, pesci, piccoli mammiferi,
+                        rettili e animali da cortile. Vieni a conoscerli dal vivo e fatti consigliare quello giusto per
+                        la tua famiglia.</p>
+                    <p class="hero-status" aria-live="polite"><span class="dot"></span><span id="openText">Orari in
+                            negozio</span></p>
+                    <div class="hero-actions">
+                        <a href="#animali" class="btn btn-sun">Guarda gli animali</a>
+                        <a href="#contatti" class="btn btn-line">Orari e indirizzo</a>
+                    </div>
+                </div>
+                <div class="hero-visual" aria-hidden="true">
+                    <figure class="hv-main"><img
+                            src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=900&q=80"
+                            alt="" loading="eager"></figure>
+                    <figure class="hv-a"><img
+                            src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=500&q=80"
+                            alt="" loading="eager"></figure>
+                    <figure class="hv-b"><img
+                            src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=500&q=80"
+                            alt="" loading="eager"></figure>
+                    <span class="sticker">Cuccioli, mici e piume<br>ti aspettano in negozio</span>
+                </div>
+            </div>
+        </section>
+
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track">
+                <span>Cani</span><span>Gatti</span><span>Canarini</span><span>Cocorite</span><span>Pesci</span><span>Conigli</span><span>Criceti</span><span>Tartarughe</span><span>Galline</span><span>Anatre</span>
+                <span>Cani</span><span>Gatti</span><span>Canarini</span><span>Cocorite</span><span>Pesci</span><span>Conigli</span><span>Criceti</span><span>Tartarughe</span><span>Galline</span><span>Anatre</span>
+            </div>
+        </div>
+
+        <section class="section" id="animali">
+            <div class="container">
+                <header class="section-head">
+                    <h2>I nostri animali</h2>
+                    <p>Ogni animale viene seguito e accudito in negozio con attenzione. Prima di affidarlo ti spieghiamo
+                        come curarlo. La disponibilità cambia spesso: chiedici cosa c'è oggi.</p>
+                </header>
+                <div class="chips" role="group" aria-label="Filtra gli animali"><button class="chip on"
+                        data-f="all">Tutti</button><button class="chip" data-f="compagnia">Da compagnia</button><button
+                        class="chip" data-f="acqua">Acquari e terrari</button><button class="chip" data-f="cortile">Da
+                        cortile</button></div>
+                <div class="animal-grid" id="animalGrid">
+                    <a href="#contatti" class="a-card wide" data-group="compagnia"><img
+                            src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=1200&q=80"
+                            alt="Cani" loading="lazy">
+                        <div>
+                            <h3>Cani</h3>
+                            <p>Cuccioli e adulti, con microchip e libretto sanitario.</p>
+                        </div>
+                    </a>
+                    <a href="#contatti" class="a-card" data-group="compagnia"><img
+                            src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80"
+                            alt="Gatti" loading="lazy">
+                        <div>
+                            <h3>Gatti</h3>
+                            <p>Europei e di razza.</p>
+                        </div>
+                    </a>
+                    <a href="#contatti" class="a-card" data-group="compagnia"><img
+                            src="https://images.unsplash.com/photo-1444464666168-49d633b86797?auto=format&fit=crop&w=800&q=80"
+                            alt="Uccelli" loading="lazy">
+                        <div>
+                            <h3>Uccelli</h3>
+                            <p>Canarini, cocorite e pappagallini.</p>
+                        </div>
+                    </a>
+                    <a href="#contatti" class="a-card" data-group="acqua"><img
+                            src="https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80"
+                            alt="Pesci e acquari" loading="lazy">
+                        <div>
+                            <h3>Pesci e acquari</h3>
+                            <p>Acqua dolce e tropicali.</p>
+                        </div>
+                    </a>
+                    <a href="#contatti" class="a-card" data-group="compagnia"><img
+                            src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=800&q=80"
+                            alt="Piccoli mammiferi" loading="lazy">
+                        <div>
+                            <h3>Piccoli mammiferi</h3>
+                            <p>Criceti, conigli nani, porcellini d'India.</p>
+                        </div>
+                    </a>
+                    <a href="#contatti" class="a-card" data-group="acqua"><img
+                            src="https://images.unsplash.com/photo-1504450874802-0ba2bcd9b5ae?auto=format&fit=crop&w=800&q=80"
+                            alt="Rettili e anfibi" loading="lazy">
+                        <div>
+                            <h3>Rettili e anfibi</h3>
+                            <p>Tartarughe, gechi e altro, su richiesta.</p>
+                        </div>
+                    </a>
+                    <a href="#contatti" class="a-card wide" data-group="cortile"><img
+                            src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=1600&q=80"
+                            alt="Animali da cortile" loading="lazy">
+                        <div>
+                            <h3>Animali da cortile</h3>
+                            <p>Galline, anatre, oche e conigli da fattoria: il nome del negozio è una promessa.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="need" id="necessario">
+            <div class="container need-inner">
+                <h2>Per cominciare col piede giusto, in negozio trovi anche il necessario.</h2>
+                <ul>
+                    <li><strong>Mangimi</strong><span>per ogni specie ed età</span></li>
+                    <li><strong>Accessori</strong><span>cucce, gabbie, trasportini, terrari</span></li>
+                    <li><strong>Cura quotidiana</strong><span>giochi, igiene, integratori</span></li>
+                </ul>
+                <a href="#contatti" class="btn btn-sun">Chiedi un consiglio</a>
+            </div>
+        </section>
+
+        <section class="section steps-sec" id="come-funziona">
+            <div class="container">
+                <header class="section-head">
+                    <h2>Come funziona</h2>
+                    <p>Nessuna fretta: scegliere un animale è una decisione da prendere con calma.</p>
+                </header>
+                <ol class="steps">
+                    <li>
+                        <h3>Vieni a conoscerli</h3>
+                        <p>Passa in negozio negli orari di apertura e guarda gli animali da vicino.</p>
+                    </li>
+                    <li>
+                        <h3>Fatti consigliare</h3>
+                        <p>Ti spieghiamo spazi, cibo e cure, e ti aiutiamo a capire quale animale è adatto a te.</p>
+                    </li>
+                    <li>
+                        <h3>Porta a casa il tuo amico</h3>
+                        <p>Ti diamo ciò che serve per partire bene e restiamo a disposizione anche dopo.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section" id="chi-siamo">
+            <div class="container">
+                <header class="section-head">
+                    <h2>Persone prima che negozianti</h2>
+                    <p>La Nuova Fattoria è un negozio di famiglia che vive per gli animali. Ti ascoltiamo, ti spieghiamo
+                        cosa serve davvero e restiamo a disposizione anche dopo.</p>
+                </header>
+                <div class="features">
+                    <article>
+                        <h3>Consigli sinceri</h3>
+                        <p>Ti diciamo anche quando un animale non è adatto a te.</p>
+                    </article>
+                    <article>
+                        <h3>Animali controllati</h3>
+                        <p>Lavoriamo con allevatori selezionati e controlliamo ogni animale che arriva.</p>
+                    </article>
+                    <article>
+                        <h3>Assistenza dopo l'acquisto</h3>
+                        <p>Dubbi su alimentazione o cure? Passa o chiamaci.</p>
+                    </article>
+                    <article>
+                        <h3>Ambiente pulito</h3>
+                        <p>Spazi curati e a norma, dove gli animali stanno bene.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section gallery-sec" id="galleria">
+            <div class="container">
+                <header class="section-head light">
+                    <h2>Uno sguardo in negozio</h2>
+                </header>
+                <div class="gallery">
+                    <figure class="g1"><img
+                            src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=1400&q=80"
+                            alt="La fattoria" loading="lazy"></figure>
+                    <figure><img
+                            src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=800&q=80"
+                            alt="Cuccioli" loading="lazy"></figure>
+                    <figure><img
+                            src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=800&q=80"
+                            alt="Gatti" loading="lazy"></figure>
+                    <figure class="g4"><img
+                            src="https://images.unsplash.com/photo-1612170153139-6f881ff067e0?auto=format&fit=crop&w=1400&q=80"
+                            alt="Animali da cortile" loading="lazy"></figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band">
+            <div class="container cta-inner">
+                <div>
+                    <h2>Hai già un animale in mente?</h2>
+                    <p>Chiamaci o scrivici su WhatsApp: ti diciamo subito se è disponibile.</p>
+                </div>
+                <div class="cta-actions"><a class="btn btn-sun" href="tel:+390000000000">Chiama il negozio</a><a
+                        class="btn btn-line" data-wa href="#" target="_blank" rel="noopener">Scrivici su WhatsApp</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contatti">
+            <div class="container contact">
+                <div>
+                    <h2>Passa a trovarci</h2>
+                    <p class="lead">Il modo migliore per scegliere è vederli dal vivo. Entra, prenditi il tuo tempo e
+                        fatti consigliare.</p>
+                    <dl class="info">
+                        <div>
+                            <dt>Indirizzo</dt>
+                            <dd>Via dei Campi 12, 00100 Roma (RM)</dd>
+                        </div>
+                        <div>
+                            <dt>Telefono</dt>
+                            <dd><a href="tel:+390000000000">+39 000 000 0000</a></dd>
+                        </div>
+                        <div>
+                            <dt>Email</dt>
+                            <dd><a href="mailto:info@lanuovafattoria.it">info@lanuovafattoria.it</a></dd>
+                        </div>
+                    </dl>
+                    <h3 class="hours-title">Orari di apertura</h3>
+                    <ul class="hours" id="hours">
+                        <li data-d="1"><span>Lunedì</span><span>9:00–19:30</span></li>
+                        <li data-d="2"><span>Martedì</span><span>9:00–19:30</span></li>
+                        <li data-d="3"><span>Mercoledì</span><span>9:00–19:30</span></li>
+                        <li data-d="4"><span>Giovedì</span><span>9:00–19:30</span></li>
+                        <li data-d="5"><span>Venerdì</span><span>9:00–19:30</span></li>
+                        <li data-d="6"><span>Sabato</span><span>9:00–19:30</span></li>
+                        <li data-d="0"><span>Domenica</span><span>9:30–13:00</span></li>
+                    </ul>
+                </div>
+                <div class="map"><iframe title="Mappa del negozio" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        src="https://www.google.com/maps?q=Via+dei+Campi+12,+00100+Roma&output=embed"></iframe></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="foot-mark" aria-hidden="true">La Nuova Fattoria</div>
+        <div class="container foot">
+            <span>© <span id="year"></span> La Nuova Fattoria · Negozio di animali</span>
+            <span>Via dei Campi 12, Roma · P.IVA 00000000000</span>
+        </div>
+    </footer>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Foto ingrandita"><button class="lb-close"
+            aria-label="Chiudi">×</button><img alt=""></dialog>
+    <nav class="dock" aria-label="Contatto rapido">
+        <a href="tel:+390000000000"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" />
+            </svg>Chiama</a>
+        <a data-wa href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21 11.5a8.4 8.4 0 01-12.4 7.4L3 20.5l1.6-5.4A8.5 8.5 0 1121 11.5z" />
+            </svg>WhatsApp</a>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=Via+dei+Campi+12,+00100+Roma" target="_blank"
+            rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z" />
+                <circle cx="12" cy="10" r="2.5" />
+            </svg>Indicazioni</a>
+    </nav>
+    <button class="to-top" id="toTop" aria-label="Torna su"><svg viewBox="0 0 24 24" width="18" height="18" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 19V5M6 11l6-6 6 6" />
+        </svg></button>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
